@@ -16,7 +16,14 @@ const nextConfig: NextConfig = {
   agentRules: false,
   experimental: {
     agentUpgrade: false
-  }
+  },
+  // static export config
+  output: 'export',
+  images: {
+    unoptimized: true,
+  },
+  basePath: '/conscious',
+  trailingSlash: true
 };
 
 export default nextConfig;
