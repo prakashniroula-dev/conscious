@@ -3,7 +3,7 @@ name: deploy site to github pages
 # manual & automatic triggers
 on:
   push:
-    branches: ["main"]
+    branches: ["web"]
   workflow_dispatch:
 
 # needs write permission to push to branch (gh-pages)
