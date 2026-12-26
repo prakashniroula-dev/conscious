@@ -14,9 +14,9 @@ export default function GrainyRadial() {
           GRAIN,
           "radial-gradient(ellipse 120% 120% at 0% 0%, #18181a 0%, #101012 35%, #09090b 70%, #050506 100%)",
         ].join(", "),
-        backgroundSize: "280px 280px, 100% 100%, 100% 100%",
-        backgroundRepeat: "repeat, no-repeat, no-repeat",
-        backgroundBlendMode: "soft-light, normal, normal",
+        backgroundSize: "280px 280px, 100% 100%",
+        backgroundRepeat: "repeat, no-repeat",
+        backgroundBlendMode: "soft-light, normal",
       }}
     />
   );
